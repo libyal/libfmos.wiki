@@ -1,1 +1,13 @@
-Welcome to the libfmos wiki!
+libfmos is a library for Mac OS data types.
+
+Project information:
+
+* Status: experimental
+* Licence: LGPLv3+
+
+For more information see:
+
+* [How to build from source](https://github.com/libyal/libfmos/wiki/Building)
+* [Downloads](https://github.com/libyal/libfmos/releases)
+* [Documentation](https://github.com/libyal/libfmos/tree/main/documentation)
+
